@@ -1,9 +1,12 @@
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader';
+
 export class ModelLoader {
     constructor(scene) {
         this.scene = scene;
         this.currentMesh = null;
         this.baseScale = 1.0; // Stores the normalization scale
-        this.loader = new THREE.GLTFLoader();
+        this.loader = new GLTFLoader();
 
         // Manual Adjustment Offsets
         this.manualScale = 1.0;

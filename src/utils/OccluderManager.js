@@ -1,3 +1,5 @@
+import * as THREE from 'three';
+
 export class OccluderManager {
     constructor(scene) {
         this.scene = scene;
@@ -19,6 +21,11 @@ export class OccluderManager {
         // Position bias (offset in world units)
         // Increased to 0.08 for significant separation to ensure opposite-side placement
         this.positionBias = new THREE.Vector3(0, 0, 0.1);
+
+        // Scale multipliers (initialized to defaults)
+        this.scaleX = 0.04;
+        this.scaleY = 0.18;
+        this.scaleZ = 0.04;
 
         // Create occluder mesh
         this.createOccluder();
