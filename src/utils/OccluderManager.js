@@ -4,7 +4,7 @@ export class OccluderManager {
 
         // Configuration
         this.enabled = true; // Set to false to disable occluder
-        this.debugMode = true; // Set to true to make occluder visible (red wireframe)
+        this.debugMode = false; // Set to true to make occluder visible (red wireframe)
 
         // Rotation offset - trying negative Z-axis rotation to align parallel to bone
         // Cylinder should match the angle of the green MediaPipe line

@@ -55,6 +55,7 @@ const ARView = ({ selectedRingPath, onBack }) => {
 
         const ringPlacer = new RingPlacer();
         const occluderManager = new OccluderManager(scene);
+        
 
         // Store refs
         sceneRef.current = scene;
@@ -89,8 +90,8 @@ const ARView = ({ selectedRingPath, onBack }) => {
                 offsetY = 0;
             }
 
-            const screenX = lm.x * videoW * scale + offsetX;
-            // const screenX = (1 - lm.x) * videoW * scale + offsetX;
+          //const screenX = lm.x * videoW * scale + offsetX;
+            const screenX = (1 - lm.x) * videoW * scale + offsetX;
             const screenY = lm.y * videoH * scale + offsetY;
 
             const ndcX = (screenX / screenW) * 2 - 1;
@@ -255,7 +256,7 @@ const ARView = ({ selectedRingPath, onBack }) => {
                     width: '100%',
                     height: '100%',
                     objectFit: 'cover',
-                    transform: 'scaleX(-1)', // Mirror effect
+                    transform: 'scaleX(1)', // Mirror effect
                     zIndex: 1
                 }}
                 playsInline
