@@ -55,6 +55,7 @@ const ARView = ({ selectedRingPath, onBack }) => {
 
     const ringPlacer = new RingPlacer();
     const occluderManager = new OccluderManager(scene);
+    occluderManager.setDebugMode(false);
 
     // Store refs
     sceneRef.current = scene;
