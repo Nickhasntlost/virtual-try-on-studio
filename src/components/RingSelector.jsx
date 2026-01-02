@@ -4,14 +4,14 @@ const rings = [
   {
     id: 'ring_base',
     name: 'Eternal Elegance',
-    path: '/models/base.glb',
+    path: '/models/ring.glb',
     gradient: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
     description: 'Classic base design'
   },
   {
     id: 'ring_default',
     name: 'Golden Sunburst',
-    path: '/models/ring.glb',
+    path: '/models/ring1.glb',
     gradient: 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
     description: 'Radiant gold finish'
   },
@@ -33,6 +33,13 @@ const rings = [
     id: 'ring_4',
     name: 'Rose Platinum',
     path: '/models/ring4.glb',
+    gradient: 'linear-gradient(135deg, #fa709a 0%, #fee140 100%)',
+    description: 'Premium rose gold'
+  },
+  {
+    id: 'ring_5',
+    name: 'Rose Platinum',
+    path: '/models/ring5.glb',
     gradient: 'linear-gradient(135deg, #fa709a 0%, #fee140 100%)',
     description: 'Premium rose gold'
   },
